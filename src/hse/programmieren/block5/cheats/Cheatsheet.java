@@ -5,9 +5,9 @@ import java.util.ArrayList;
 public class Cheatsheet { // öffentlich sichtbare Klasse
 
     private String someValue; // nur für dieses Object/Instanz sichtbare Variable bzw. Feldvariable oder Eigenschaft
-    private static String GLOBAL_VALUE; // nur für diese Klasse sichtbare Konstantenvariable bzw. globale Eigenschaft
+    private static Integer GLOBAL_VALUE; // nur für diese Klasse sichtbare Konstantenvariable bzw. globale Eigenschaft
     private CheatCode cheatCode = CheatCode.FREE_BEER; // wieder eine Feldvariable mit initialem Wert
-    private final ArrayList<Lecture> lectures; // wieder eine Feldvariable, aber ohne initialen Wert. Diese Variable ist final, das bedeutet, man kann nie wieder ein neues Objekt zuweisen.
+    private final ArrayList<Lecture> lectures; // wieder eine Feldvariable, aber ohne initialen Wert. Diese Variable ist final, das bedeutet, man kann nie wieder ein neues Objekt zuweisen. Es ist eine Liste die eine dynamische Anzahl an Werten speichern kann, die alle den Typen Lecture haben
 
     public Cheatsheet(String someValue) { // Konstruktor mit genau einem Übergabeparameter
         this.someValue = someValue; // Wertzuweisung an die Feldvariable
@@ -30,8 +30,12 @@ public class Cheatsheet { // öffentlich sichtbare Klasse
         return this.someValue;
     }
 
-    public String getGlobalValue() { // Getter für den global verfügbaren Wert. Es ist möglich statische Konstanten in einer nicht-statischen Methode aufzurufen, wie hier.
+    public Integer getGlobalValue() { // Getter für den global verfügbaren Wert. Es ist möglich statische Konstanten in einer nicht-statischen Methode aufzurufen, wie hier.
         return GLOBAL_VALUE;
+    }
+
+    public void setGlobalValue(Integer globalValue) {
+        GLOBAL_VALUE = globalValue;
     }
 
     public CheatCode getCheatCode() { // Ein weiterer Getter, das Pattern wiederholt sich, nur ist hier ein anderer Rückgabewert
