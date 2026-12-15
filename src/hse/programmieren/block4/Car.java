@@ -9,9 +9,11 @@ public class Car {
     public double speed;
     public String color;
 
+    // region folie085
     public Car(String brand) {
         this.brand = brand;
     }
+    // endregion
 
     public Car(String brand, String model) {
         this.brand = brand;
@@ -30,8 +32,10 @@ public class Car {
 
     }
 
+    // region folie088
     public String getBrand() {
         return this.brand;
     }
+    // endregion
 
 }
