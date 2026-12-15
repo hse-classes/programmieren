@@ -1,0 +1,67 @@
+/* HSE-Theme für reveal.js, angelehnt an die PowerPoint-Vorlage der Hochschule Esslingen */
+:root {
+  --hse-navy: #002d58;
+  --hse-red: #d70f3c;
+  --hse-blue: #00aadc;
+  --hse-lightblue: #d6eaf8;
+  --hse-grey: #dcdcdc;
+  --r-main-font: Calibri, Carlito, "Segoe UI", Lato, Arial, sans-serif;
+  --r-code-font: "JetBrains Mono", "Fira Code", Consolas, Menlo, monospace;
+}
+.reveal-viewport { background: #fff; }
+.reveal {
+  font-family: var(--r-main-font);
+  font-size: 28px;
+  color: var(--hse-navy);
+}
+.reveal .slides { text-align: left; }
+.reveal .slides section { padding: 18px 40px 40px 40px; box-sizing: border-box; height: 100%; }
+
+/* Überschriften */
+.reveal h1, .reveal h2, .reveal h3 { font-family: var(--r-main-font); margin: 0 0 .4em 0; line-height: 1.15; }
+.reveal h2 {
+  margin-right: 230px; min-height: 1.2em;
+  font-size: 1.25em; font-weight: 600; text-transform: uppercase; color: var(--hse-red);
+}
+.reveal h2 span { color: var(--hse-navy); }
+.reveal .subtitle { color: var(--hse-blue); font-weight: 600; margin: 0 0 .6em 0; font-size: .95em; }
+
+/* Text */
+.reveal p { margin: 0 0 .5em 0; }
+.reveal ul, .reveal ol { margin: 0 0 .5em 1.1em; }
+.reveal ul ul { margin-bottom: 0; font-size: .9em; }
+.reveal li { margin: .15em 0; }
+.reveal strong { color: var(--hse-navy); }
+.reveal a { color: var(--hse-blue); }
+.reveal img { max-width: 100%; max-height: 520px; }
+.reveal img.diagram { display: block; margin: 0 auto; max-height: 560px; }
+
+/* Code */
+.reveal pre {
+  font-family: var(--r-code-font); font-size: .68em; line-height: 1.35;
+  margin: .3em 0 .6em 0; width: 100%;
+  box-shadow: 0 6px 18px rgba(0,0,0,.25); border-radius: 8px;
+}
+.reveal pre code { max-height: 540px; padding: 14px 18px; border-radius: 8px; }
+.reveal code { font-family: var(--r-code-font); }
+.reveal :not(pre) > code { background: #f2f4f7; padding: 0 .2em; border-radius: 3px; }
+
+/* Tabellen */
+.reveal table { border-collapse: collapse; font-size: .62em; margin: .3em 0; }
+.reveal table th { background: var(--hse-blue); color: #fff; text-align: left; padding: .25em .5em; }
+.reveal table td { background: var(--hse-lightblue); border: 2px solid #fff; padding: .2em .5em; }
+
+/* Zweispaltiges Layout:  <div class="cols"><div>…</div><div>…</div></div> */
+.reveal .cols { display: flex; gap: 32px; align-items: flex-start; }
+.reveal .cols > div { flex: 1 1 0; min-width: 0; }
+
+/* Titel- und Blockfolien */
+.reveal section.title-slide, .reveal section.block-title { display: flex !important; flex-direction: column; justify-content: center; }
+.reveal section.title-slide h1, .reveal section.block-title h1 { color: var(--hse-red); text-transform: uppercase; font-size: 2.2em; }
+.reveal section.title-slide h3, .reveal section.block-title h3 { color: var(--hse-navy); font-size: 1.3em; }
+
+/* Logo und Fußzeile */
+.hse-logo { position: fixed; top: 14px; right: 22px; height: 48px; z-index: 30; }
+.hse-footer { position: fixed; bottom: 10px; left: 22px; font-size: 13px; color: #888; z-index: 30; font-family: Calibri, Carlito, Arial, sans-serif; }
+.reveal .slide-number { background: transparent; color: #888; font-size: 13px; }
+@media print { .hse-logo, .hse-footer { position: absolute; } }
