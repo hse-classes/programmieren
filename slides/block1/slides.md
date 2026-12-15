@@ -39,7 +39,7 @@ Hochschule Esslingen
 </div>
 
 Note:
-(Original: PPTX-Folie 2)
+
 
 ---
 
@@ -52,18 +52,15 @@ Note:
 <div class="cols">
 <div>
 
-- <strong>Ludwig Berkenheier</strong>
+- <strong>Andreas Lautner</strong>
   - Studium
-    - Bachelor General Management (Hochschule für Technik)
-    - Bachelor Wirtschaftsinformatik (Hochschule Esslingen)
+    - zzz
   - Berufserfahrung
-    - Fullstack Softwareentwickler seit 2021
+    - Fullstack Softwareentwickler seit yyy
   - Hobbies
-    - Coding
-    - Hacking
-    - Gaming
+    - xxx
   - Kontakt:
-    - [Ludwig.Berkenheier@hs-esslingen.de](mailto:Ludwig.Berkenheier@hs-esslingen.de)
+    - [Andreas.Lautner@hs-esslingen.de](mailto:Andreas.Lautner@hs-esslingen.de)
 
 </div>
 <div>
@@ -74,7 +71,7 @@ Note:
 </div>
 
 Note:
-(Original: PPTX-Folie 3)
+
 
 ---
 
@@ -87,14 +84,14 @@ Note:
 - Was habt ihr davor gemacht?
     - Wer hat schon mal studiert?
     - Wer hat Schon mal programmiert?
-    - Was für programmiersprachen kennt ihr schon (auch wenn nur den namen)?
+    - Was für Programmiersprachen kennt ihr schon (auch wenn nur den Namen)?
 - Was möchtet ihr nach dem studium machen?
     - Wer will weiter programmieren?
     - Wer will in die Beratung?
-    - Wer hat noch keine ahnung?
+    - Wer hat noch keine Ahnung?
 
 Note:
-(Original: PPTX-Folie 4)
+
 
 ---
 
@@ -103,15 +100,15 @@ Note:
 ## Einführung
 
 - 15 Vorlesungstage mit je 4 Vorlesungen à 45 min
-- Umfang der Vorlesung aus Modulhandbuch SPO5 WKB
+- Umfang der Vorlesung aus [Modulhandbuch SPO6 WKB](https://www.hs-esslingen.de/fileadmin/user_upload/hs-esslingen/Institut_fuer_Informatik/Modulhandbuch/Modulhandbuch_SPO6_WKB.pdf)
 - 10ECTS ≈ 300h Arbeit 1/3 der Gesamtzeit des 1. Semesters
 - Note rein aus der Vorlesung, das Labor ist nur zu bestehen
 - Das Labor ist eine Pflichtveranstaltung und es herrscht Anwensenheitspflicht
-- Klausur handschriftlich 90min
+- Klausur handschriftlich **90min**
 - Probeklausur voraussichtlich im Dezember
 
 Note:
-(Original: PPTX-Folie 5)
+
 
 ---
 
@@ -122,7 +119,7 @@ Note:
 <img src="img/3109be8dd3.jpg" alt="">
 
 Note:
-(Original: PPTX-Folie 6)
+
 
 ---
 
@@ -130,19 +127,18 @@ Note:
 
 ## Wichtige Hinweise
 
-- <strong>04. Dezember</strong> Probeklausur (Freitag)
-- <strong>11. Dezember</strong> Feedback und Wiederholung (Freitag)
-- <strong>22. Januar letzte</strong> Vorlesung (Freitag)
-- <strong>25. Januar</strong> bis <strong>12. Februar</strong> Prüfungszeit
-- [Hochschulkalender 2026](https://www.hs-esslingen.de/fileadmin/media/Aktuelles/Semestertermine/Kalender_2026_final2.pdf)
+- <strong>04. Juni</strong> Probeklausur (Freitag)
+- <strong>11. Juni</strong> Feedback und Wiederholung (Freitag)
+- <strong>18. Juli letzte</strong> Vorlesung (Freitag)
+- <strong>05. Juli</strong> bis <strong>23. Juli</strong> Prüfungszeit
 - [Hochschulkalender 2027](https://www.hs-esslingen.de/fileadmin/media/Aktuelles/Semestertermine/Kalender_2027_V01.pdf)
 - <strong>Bildet früh Lerngruppen</strong>
-- Bereitet die Vorlesungen <strong>regelmäßig</strong> nach
-- Stellt bei immer Fragen, schließt früh Lücken
+- Bereitet die Vorlesungen <strong>regelmäßig</strong>vor und nach
+- Stellt bei Unwissenheit immer Fragen, schließt früh Lücken
 - [https://discord.gg/KbhFhutTx](https://discord.gg/KbhFhutTx)
 
 Note:
-(Original: PPTX-Folie 7)
+
 
 ---
 
@@ -155,7 +151,7 @@ Note:
 - Implementiere ein Programm, das überprüft, ob ein vom Benutzer eingegebenes Passwort bestimmten Sicherheitsanforderungen entspricht. Das Passwort muss mindestens 16 Zeichen lang sein, eine Zahl, ein Sonderzeichen aber nicht am Anfang oder Ende enthalten.
 
 Note:
-(Original: PPTX-Folie 8)
+
 
 ---
 
@@ -173,13 +169,9 @@ Note:
 - Polymorphie
 - Fehler &amp; Testen
 - Mengenoperationen &amp; Enum &amp; Record &amp; Switch Expressions
-- <strong>Prüfungsvorbereitung</strong> - Probe-Klausur (04.12.2026, Freitag)
-- <strong>Prüfungsvorbereitung</strong> - Feedback und Wiederholung (11.12.2026, Freitag)
+- <strong>Prüfungsvorbereitung</strong> - Probe-Klausur (04.06.2027, Freitag)
+- <strong>Prüfungsvorbereitung</strong> - Feedback und Wiederholung (11.06.2027, Freitag)
 - Dateioperationen
-- Datentypen-Vertiefung(Zur Auswahl)
-- Spielentwicklung - Planung und Grundgerüst (Zur Auswahl)
-- Spielentwicklung – Implementierung (Zur Auswahl)
-- Spielentwicklung – Finalisierung (Zur Auswahl)
 
 Note:
-(Original: PPTX-Folie 9)
+

@@ -2,7 +2,7 @@ package hse.programmieren.block5;
 
 public class CamelcaseSolution {
 
-    static void main() {
+    public static void main(String [] args) {
         System.out.println(lowerCaseString("hallo"));
     }
 

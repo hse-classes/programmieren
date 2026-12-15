@@ -4,7 +4,7 @@ import hse.programmieren.block5.aufgaben.aufgabe1.Color;
 
 import java.util.Objects;
 
-public final class ClassicCar {
+public final class ClassicCar extends Object {
 
     private final String model;
     private final Color color;
