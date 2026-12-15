@@ -7,7 +7,7 @@ Reveal.initialize({
   margin: 0.04,
   center: false,
   transition: 'none',
-  plugins: [RevealMarkdown, RevealHighlight, RevealNotes, RevealSearch, RevealZoom],
+  plugins: [RevealMarkdown, RevealCodeInclude, RevealHighlight, RevealNotes, RevealSearch, RevealZoom],
 }).then(() => {
   // Lange Code-Beispiele automatisch kleiner setzen, damit sie auf die Folie passen
   document.querySelectorAll('.reveal pre code').forEach((code) => {

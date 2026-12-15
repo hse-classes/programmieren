@@ -5,7 +5,6 @@
 ### Mengenoperationen und Files
 
 Note:
-Automatisch aus Programmieren-1-WKB.pptx (Folien 152–158) konvertiert.
 
 
 ---
@@ -23,7 +22,6 @@ Automatisch aus Programmieren-1-WKB.pptx (Folien 152–158) konvertiert.
 <img src="img/123be34720.png" alt="">
 
 Note:
-(Original: PPTX-Folie 152)
 
 ---
 
@@ -36,7 +34,6 @@ Note:
 <img src="img/80209f8a98.png" alt="">
 
 Note:
-(Original: PPTX-Folie 153)
 
 ---
 
@@ -52,7 +49,6 @@ Note:
       - Verwende dafür <strong>keinen</strong> Loop (egal ob for, while oder recursion)
 
 Note:
-(Original: PPTX-Folie 154)
 
 ---
 
@@ -69,7 +65,6 @@ Note:
 <img src="img/eb23d0a6e2.png" alt="">
 
 Note:
-(Original: PPTX-Folie 155)
 
 ---
 
@@ -86,7 +81,6 @@ Note:
       - Vorsicht bei der Verwendung von der <strong>equals()</strong> und <strong>contains()</strong> Methode (<strong>Tipp</strong>: Referenz vs. Wert)
 
 Note:
-(Original: PPTX-Folie 156)
 
 ---
 
@@ -99,30 +93,17 @@ Note:
 
 - <strong>Aus Dateien lesen und in Dateien schreiben</strong>
 
-```java
-Writer writer = new FileWriter("_write.txt");
-writer.write("programmieren-1");
-writer.close();
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block8/folien/folie157/Beispiele.java" data-region="beispiel1"></code></pre>
 
 </div>
 <div>
 
-```java
-Scanner scanner = new Scanner(new File("_read.txt"));
-
-while (scanner.hasNextLine()) {
-    System.out.println(scanner.nextLine());
-}
-
-scanner.close();
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block8/examples/ReadWrite.java" data-region="folie157"></code></pre>
 
 </div>
 </div>
 
 Note:
-(Original: PPTX-Folie 157)
 
 ---
 
@@ -138,4 +119,3 @@ Note:
       - Gib die sortierte Menge auf der Konsole aus
 
 Note:
-(Original: PPTX-Folie 158)

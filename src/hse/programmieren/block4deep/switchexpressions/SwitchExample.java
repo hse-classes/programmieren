@@ -7,6 +7,7 @@ public class SwitchExample {
     }
 
     static void ifWay() {
+        // region folie102
         String kundenTyp = "PREMIUM";
         int rabatt;
 
@@ -21,9 +22,11 @@ public class SwitchExample {
         }
 
         System.out.println("Dein Rabatt: " + rabatt + "%");
+        // endregion
     }
 
     static void switchWay() {
+        // region folie103
         String kundenTyp = "PREMIUM";
 
         int rabatt = switch (kundenTyp) {
@@ -34,6 +37,7 @@ public class SwitchExample {
         };
 
         System.out.println("Dein Rabatt: " + rabatt + "%");
+        // endregion
     }
 
     static void switchWayBadPractice() {
@@ -49,6 +53,7 @@ public class SwitchExample {
     }
 
     static void switchWayWithYield() {
+        // region folie104
         String kundenTyp = "PREMIUM";
 
         int rabatt = switch (kundenTyp) {
@@ -71,9 +76,11 @@ public class SwitchExample {
         };
 
         System.out.println("Dein Rabatt: " + rabatt + "%");
+        // endregion
     }
 
     static void switchWayWithEnum() {
+        // region folie106
         Type kundenTyp = Type.PREMIUM;
 
         int rabatt = switch (kundenTyp) {
@@ -83,6 +90,7 @@ public class SwitchExample {
         };
 
         System.out.println("Dein Rabatt: " + rabatt + "%");
+        // endregion
     }
 
     enum Type {

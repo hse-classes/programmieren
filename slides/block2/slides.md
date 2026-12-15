@@ -5,7 +5,6 @@
 ### Einführung in Java
 
 Note:
-Automatisch aus Programmieren-1-WKB.pptx (Folien 10–26) konvertiert.
 
 
 ---
@@ -19,7 +18,6 @@ Automatisch aus Programmieren-1-WKB.pptx (Folien 10–26) konvertiert.
 <img class="diagram" src="img/folie010-diagramm.png" alt="Diagramm Folie 10">
 
 Note:
-(Original: PPTX-Folie 10)
 
 ---
 
@@ -32,7 +30,6 @@ Note:
 <img class="diagram" src="img/folie011-diagramm.png" alt="Diagramm Folie 11">
 
 Note:
-(Original: PPTX-Folie 11)
 
 ---
 
@@ -69,7 +66,6 @@ Note:
 </div>
 
 Note:
-(Original: PPTX-Folie 12)
 
 ---
 
@@ -100,7 +96,6 @@ Note:
 </div>
 
 Note:
-(Original: PPTX-Folie 13)
 
 ---
 
@@ -113,15 +108,7 @@ Note:
 <div class="cols">
 <div>
 
-```java
-package pep.dev;
-
-public class VehicleApplication {
-    public static void main(String[] args) {
-        System.out.println("Brumm brumm!");
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie014/VehicleApplication.java" data-region="folie"></code></pre>
 
 <img src="img/83debd04fe.png" alt="">
 
@@ -134,7 +121,6 @@ public class VehicleApplication {
 </div>
 
 Note:
-(Original: PPTX-Folie 14)
 
 ---
 
@@ -147,7 +133,6 @@ Note:
 <img class="diagram" src="img/folie015-diagramm.png" alt="Diagramm Folie 15">
 
 Note:
-(Original: PPTX-Folie 15)
 
 ---
 
@@ -170,18 +155,12 @@ Note:
 
 <img class="diagram" src="img/folie016-diagramm.png" alt="Diagramm Folie 16">
 
-```java
-package pep.dev;
-
-public class VehicleApplication {
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie016/VehicleApplication.java" data-region="folie"></code></pre>
 
 </div>
 </div>
 
 Note:
-(Original: PPTX-Folie 16)
 
 ---
 
@@ -194,7 +173,6 @@ Note:
 <img class="diagram" src="img/folie017-diagramm.png" alt="Diagramm Folie 17">
 
 Note:
-(Original: PPTX-Folie 17)
 
 ---
 
@@ -224,21 +202,12 @@ Note:
 </div>
 <div>
 
-```java
-package pep.dev;
-
-public class VehicleApplication {
-    public static void main(String[] args) {
-        System.out.println("Brumm brumm!");
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie014/VehicleApplication.java" data-region="folie"></code></pre>
 
 </div>
 </div>
 
 Note:
-(Original: PPTX-Folie 18)
 
 ---
 
@@ -266,7 +235,6 @@ Note:
 </div>
 
 Note:
-(Original: PPTX-Folie 19)
 
 ---
 
@@ -290,7 +258,6 @@ Note:
 
 
 Note:
-(Original: PPTX-Folie 20)
 
 ---
 
@@ -303,17 +270,7 @@ Note:
 <div class="cols">
 <div>
 
-```java
-String vin = "WDB00000000000001";
-char gearPosition = 'P';
-byte gears = 7;
-short maxSpeed = 250;
-int price = 2000000;
-long productionDate = 315532800000L;
-float motorTemperature = 90.14f;
-double longitude = 50.937531;
-boolean engineStarted = true;
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie021/Beispiele.java" data-region="beispiel1"></code></pre>
 
 </div>
 <div>
@@ -334,7 +291,6 @@ true
 </div>
 
 Note:
-(Original: PPTX-Folie 21)
 
 ---
 
@@ -347,23 +303,7 @@ Note:
 <div class="cols">
 <div>
 
-```java
-package pep.dev;
-
-public class VehicleApplication {
-
-    public static void main(String[] args) {
-
-        float fuelBefore = 12.11f;
-        float refueled = 40.87f;
-
-        float fuelAfter = fuelBefore + refueled;
-
-        System.out.println("Fuel after: " + fuelAfter);
-
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie022/VehicleApplication.java" data-region="folie"></code></pre>
 
 </div>
 <div>
@@ -376,7 +316,6 @@ Fuel after: 52.98
 </div>
 
 Note:
-(Original: PPTX-Folie 22)
 
 ---
 
@@ -391,7 +330,6 @@ Note:
 <img src="img/4119f6327e.png" alt="">
 
 Note:
-(Original: PPTX-Folie 23)
 
 ---
 
@@ -401,32 +339,11 @@ Note:
 
 <p class="subtitle">Eingabe von Daten</p>
 
-```java
-package pep.dev;
-
-import java.util.Scanner;
-
-public class VehicleApplication {
-
-    public static void main(String[] args) {
-
-        Scanner scanner = new Scanner(System.in);
-
-        float fuelBefore = 12.11f;
-        float refueled = scanner.nextFloat();
-
-        float fuelAfter = fuelBefore + refueled;
-
-        System.out.println("Fuel after: " + fuelAfter);
-
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie024/VehicleApplication.java" data-region="folie"></code></pre>
 
 - Beispiel mit Eingabe
 
 Note:
-(Original: PPTX-Folie 24)
 
 ---
 
@@ -453,33 +370,12 @@ Note:
 </div>
 <div>
 
-```java
-package pep.dev;
-
-import java.util.Scanner;
-
-public class VehicleApplication {
-
-    public static void main(String[] args) {
-
-        Scanner scanner = new Scanner(System.in);
-
-        float fuelBefore = 12.11f;
-        float refueled = scanner.nextFloat();
-
-        float fuelAfter = fuelBefore + refueled;
-
-        System.out.println("Fuel after: " + fuelAfter);
-
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie024/VehicleApplication.java" data-region="folie"></code></pre>
 
 </div>
 </div>
 
 Note:
-(Original: PPTX-Folie 25)
 
 ---
 
@@ -496,14 +392,8 @@ Note:
 - <strong>Methode</strong>
   - Führt eine Aktion beliebig oft aus oder gibt Informationen zurück.
 
-```java
-Scanner scanner = new Scanner(System.in);
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie026/Beispiele.java" data-region="beispiel1"></code></pre>
 
-```java
-float refueled = scanner.nextFloat();
-float refueledAgain = scanner.nextFloat();
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie026/Beispiele.java" data-region="beispiel2"></code></pre>
 
 Note:
-(Original: PPTX-Folie 26)

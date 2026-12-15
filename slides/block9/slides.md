@@ -5,7 +5,6 @@
 ### Spieleentwicklung
 
 Note:
-Automatisch aus Programmieren-1-WKB.pptx (Folien 159–159) konvertiert.
 
 
 ---
@@ -29,4 +28,3 @@ Automatisch aus Programmieren-1-WKB.pptx (Folien 159–159) konvertiert.
       - Wie beende ich die Anwendung?
 
 Note:
-(Original: PPTX-Folie 159)

@@ -2,6 +2,7 @@ package hse.programmieren.block7.exercise;
 
 public class Hausi {
 
+    // region folie151
     public static int process(int number) {
         int number2 = 0;
 
@@ -19,6 +20,7 @@ public class Hausi {
         }
         return process(number1 / 10, number2 * 10 + number1 % 10);
     }
+    // endregion
 
 
 }

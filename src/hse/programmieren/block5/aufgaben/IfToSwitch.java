@@ -2,6 +2,7 @@ package hse.programmieren.block5.aufgaben;
 
 public class IfToSwitch {
 
+    // region folie108
     public String getDisplayMessage(String carStatus) {
 
         if (carStatus.equals("DRIVING")) {
@@ -14,5 +15,6 @@ public class IfToSwitch {
             return "Unbekannter Systemstatus!";
         }
     }
+    // endregion
 
 }

@@ -5,7 +5,6 @@
 ### Operatoren und Verzweigungen
 
 Note:
-Automatisch aus Programmieren-1-WKB.pptx (Folien 27–43) konvertiert.
 
 
 ---
@@ -16,19 +15,9 @@ Automatisch aus Programmieren-1-WKB.pptx (Folien 27–43) konvertiert.
 
 - <strong>Arithmetische Operatoren</strong>
 
-```java
-int a = 10;
-int b = 3;
-
-int add = a + b;
-int substract = a - b;
-int multiply = a * b;
-int divide = a / b;
-int modulo = a % b;
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie027/Beispiele.java" data-region="beispiel1"></code></pre>
 
 Note:
-(Original: PPTX-Folie 27)
 
 ---
 
@@ -39,17 +28,9 @@ Note:
 - <strong>Arithmetische Operatoren: Addition</strong>
 - Aufgabe:
 
-```java
-int carPrice = 25000;
-int insurance = 800;
-int registration = 150;
-
-int totalCost = 0;
-System.out.println("totalCost");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie028/Beispiele.java" data-region="beispiel1"></code></pre>
 
 Note:
-(Original: PPTX-Folie 28)
 
 ---
 
@@ -60,16 +41,9 @@ Note:
 - <strong>Arithmetische Operatoren: Subtraktion</strong>
 - Aufgabe:
 
-```java
-int listedPrice = 30000;
-int discount = 8000;
-
-int purchasedPrice = 0;
-System.out.println("purchasedPrice");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie029/Beispiele.java" data-region="beispiel1"></code></pre>
 
 Note:
-(Original: PPTX-Folie 29)
 
 ---
 
@@ -80,16 +54,9 @@ Note:
 - <strong>Arithmetische Operatoren: Multiplikation</strong>
 - Aufgabe:
 
-```java
-int monthlyInsurance = 85;
-int months = 12;
-
-int yearlyInsurance = 0;
-System.out.println("yearlyInsurance");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie030/Beispiele.java" data-region="beispiel1"></code></pre>
 
 Note:
-(Original: PPTX-Folie 30)
 
 ---
 
@@ -100,16 +67,9 @@ Note:
 - <strong>Arithmetische Operatoren: Division</strong>
 - Aufgabe:
 
-```java
-int totalFuel = 240;
-int totalDistance = 3000;
-
-int averageConsumption = 0;
-System.out.println("averageConsumption");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie031/Beispiele.java" data-region="beispiel1"></code></pre>
 
 Note:
-(Original: PPTX-Folie 31)
 
 ---
 
@@ -120,17 +80,9 @@ Note:
 - <strong>Arithmetische Operatoren: Punktrechnung vor Strichrechnung</strong>
 - Aufgabe:
 
-```java
-int carPrice = 20000;
-int insurance = 500;
-int years = 3;
-
-int totalCost = 0;
-System.out.println("totalCost");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie032/Beispiele.java" data-region="beispiel1"></code></pre>
 
 Note:
-(Original: PPTX-Folie 32)
 
 ---
 
@@ -141,17 +93,9 @@ Note:
 - <strong>Arithmetische Operatoren: Klammern setzen</strong>
 - Aufgabe:
 
-```java
-int fuel = 60;
-int toll = 15;
-int people = 3;
-
-int costPerPerson = 0;
-System.out.println("costPerPerson");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie033/Beispiele.java" data-region="beispiel1"></code></pre>
 
 Note:
-(Original: PPTX-Folie 33)
 
 ---
 
@@ -179,34 +123,12 @@ Note:
 </div>
 <div>
 
-```java
-int speed = 50;
-int fuel = 30;
-int distance = 100;
-
-speed = 60;
-speed += 10;
-fuel -= 5;
-distance *= 2;
-distance /= 4;
-speed %= 30;
-
-int counter = 5;
-counter++;
-counter--;
-
-int a = 5;
-int result1 = ++a;
-
-int b = 5;
-int result2 = b++;
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie034/Beispiele.java" data-region="beispiel1"></code></pre>
 
 </div>
 </div>
 
 Note:
-(Original: PPTX-Folie 34)
 
 ---
 
@@ -227,7 +149,6 @@ Note:
 
 
 Note:
-(Original: PPTX-Folie 35)
 
 ---
 
@@ -254,7 +175,6 @@ Note:
 
 
 Note:
-(Original: PPTX-Folie 36)
 
 ---
 
@@ -267,23 +187,7 @@ Note:
 
 - <strong>Beispiele</strong>
 
-```java
-int currentSpeed = 50;
-int speedLimit = 50;
-String fuelType = "Diesel";
-String requiredFuel = "Benzin";
-int odometer = 50000;
-int serviceInterval = 50000;
-int price = 25000;
-int minimumSpeed = 30;
-
-boolean speedOk = currentSpeed == speedLimit;
-boolean wrongFuel = fuelType != requiredFuel;
-boolean tooFast = currentSpeed > speedLimit;
-boolean tooSlow = currentSpeed < minimumSpeed;
-boolean serviceNeeded = odometer >= serviceInterval;
-boolean affordable = price <= 30000;
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie037/Beispiele.java" data-region="beispiel1"></code></pre>
 
 </div>
 <div>
@@ -294,7 +198,6 @@ boolean affordable = price <= 30000;
 </div>
 
 Note:
-(Original: PPTX-Folie 37)
 
 ---
 
@@ -307,23 +210,7 @@ Note:
 
 - <strong>Beispiele für Kombinationen</strong>
 
-```java
-int odometer = 50000;
-int serviceInterval = 50000;
-
-boolean hasKey = true;
-boolean hasLicense = true;
-boolean engineRunning = true;
-boolean fuelAvailable = true;
-boolean warningLight = false;
-boolean isWeekend = false;
-
-boolean canStart = hasKey && fuelAvailable;
-
-boolean needsAttention = warningLight || isWeekend;
-
-boolean engineOff = !engineRunning;
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie038/Beispiele.java" data-region="beispiel1"></code></pre>
 
 </div>
 <div>
@@ -334,7 +221,6 @@ boolean engineOff = !engineRunning;
 </div>
 
 Note:
-(Original: PPTX-Folie 38)
 
 ---
 
@@ -362,7 +248,6 @@ System.out.println("Urgent service: " + urgentService);
 ```
 
 Note:
-(Original: PPTX-Folie 39)
 
 ---
 
@@ -379,20 +264,11 @@ if (Bedingung) {
 }
 ```
 
-```java
-if (true) {
-    System.out.println("Dieser Code wird immer ausgeführt");
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie040/Beispiele.java" data-region="beispiel1"></code></pre>
 
-```java
-if (false) {
-    System.out.println("Dieser Code wird nie ausgeführt");
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie040/Beispiele.java" data-region="beispiel2"></code></pre>
 
 Note:
-(Original: PPTX-Folie 40)
 
 ---
 
@@ -405,61 +281,19 @@ Note:
 
 - <strong>If-Else-Bedingung</strong>
 
-```java
-if (false) {
-    System.out.println("Dieser Code wird nie ausgeführt");
-} else {
-    System.out.println("Dieser Code wird ausgeführt");
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie041/Beispiele.java" data-region="beispiel1"></code></pre>
 
-```java
-int speed = 45;
-
-if (speed > 50) {
-    System.out.println("Zu schnell - Strafe!");
-} else if (speed > 30) {
-    System.out.println("Geschwindigkeit OK");
-} else {
-    System.out.println("Zu langsam - Verkehrshindernis!");
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie041/Beispiele.java" data-region="beispiel2"></code></pre>
 
 </div>
 <div>
 
-```java
-int speed = 60;
-int speedLimit = 50;
-boolean hasLicense = true;
-int fuelLevel = 15;
-
-if (speed > speedLimit) {
-    System.out.println("Zu schnell gefahren!");
-}
-
-if (hasLicense) {
-    System.out.println("Darf fahren");
-} else {
-    System.out.println("Darf nicht fahren");
-}
-
-if (fuelLevel > 10) {
-    System.out.println("Genug Sprit vorhanden");
-} else {
-    System.out.println("Tanken erforderlich");
-}
-
-if (hasLicense && fuelLevel > 5) {
-    System.out.println("Fahrt kann beginnen");
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie041/Beispiele.java" data-region="beispiel3"></code></pre>
 
 </div>
 </div>
 
 Note:
-(Original: PPTX-Folie 41)
 
 ---
 
@@ -469,27 +303,9 @@ Note:
 
 - <strong>If-Else-Bedingung Verschachtelung</strong>
 
-```java
-boolean hasLicense = true;
-int fuelLevel = 15;
-
-if (hasLicense) {
-    if (fuelLevel > 10) {
-        System.out.println("Kann fahren - alles OK");
-    } else {
-        System.out.println("Hat Führerschein, aber muss tanken");
-    }
-} else {
-    if (fuelLevel > 10) {
-        System.out.println("Hat Sprit, aber keinen Führerschein");
-    } else {
-        System.out.println("Weder Führerschein noch Sprit");
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block3/folien/folie042/Beispiele.java" data-region="beispiel1"></code></pre>
 
 Note:
-(Original: PPTX-Folie 42)
 
 ---
 
@@ -501,4 +317,3 @@ Note:
 - Schreibe ein oder mehrere If-Bedingungen, die prüfen ob jemand angeschnallt(ja/nein) ist UND der Motor(ja/nein) an ist
 
 Note:
-(Original: PPTX-Folie 43)

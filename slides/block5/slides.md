@@ -5,7 +5,6 @@
 ### Enums, Switch, Rekursion, Strings und Records
 
 Note:
-Automatisch aus Programmieren-1-WKB.pptx (Folien 96–125) konvertiert.
 
 
 ---
@@ -25,7 +24,6 @@ Automatisch aus Programmieren-1-WKB.pptx (Folien 96–125) konvertiert.
 - <strong>--&gt; 2,1 reguläre vollzeit Arbeitswochen</strong>
 
 Note:
-(Original: PPTX-Folie 96)
 
 ---
 
@@ -35,16 +33,9 @@ Note:
 
 - <strong>Enum</strong>
 
-```java
-public class Vehicle {
-
-    public boolean engineStarted;
-
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/folien/folie097/Vehicle.java" data-region="folie"></code></pre>
 
 Note:
-(Original: PPTX-Folie 97)
 
 ---
 
@@ -57,7 +48,6 @@ Note:
 <img src="img/d90751d32c.png" alt="">
 
 Note:
-(Original: PPTX-Folie 98)
 
 ---
 
@@ -67,17 +57,9 @@ Note:
 
 - <strong>Enum</strong>
 
-```java
-public class Vehicle {
-
-    public String ignitionLockPosition;
-//  public short ignitionLockPosition;
-
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/folien/folie099/Vehicle.java" data-region="folie"></code></pre>
 
 Note:
-(Original: PPTX-Folie 99)
 
 ---
 
@@ -87,16 +69,9 @@ Note:
 
 - <strong>Enum</strong>
 
-```java
-public class Car {
-
-    private IgnitionState ignitionState;
-
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/folien/folie100/Car.java" data-region="folie"></code></pre>
 
 Note:
-(Original: PPTX-Folie 100)
 
 ---
 
@@ -106,17 +81,9 @@ Note:
 
 - <strong>Enum</strong>
 
-```java
-public enum IgnitionState {
-    LOCK,
-    ACC,
-    ON,
-    START
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block8/examples/IgnitionState.java" data-region="folie101"></code></pre>
 
 Note:
-(Original: PPTX-Folie 101)
 
 ---
 
@@ -128,25 +95,9 @@ Note:
 
 - Um Enums im Einsatz zu sehen, müssen wir noch ein Schritt zurück gehen
 
-```java
-String kundenTyp = "PREMIUM";
-int rabatt;
-
-if (kundenTyp.equals("STANDARD")) {
-    rabatt = 0;
-} else if (kundenTyp.equals("PREMIUM")) {
-    rabatt = 10;
-} else if (kundenTyp.equals("VIP")) {
-    rabatt = 20;
-} else {
-    rabatt = 0;
-}
-
-System.out.println("Dein Rabatt: " + rabatt + "%");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block4deep/switchexpressions/SwitchExample.java" data-region="folie102"></code></pre>
 
 Note:
-(Original: PPTX-Folie 102)
 
 ---
 
@@ -156,21 +107,9 @@ Note:
 
 - Die andere Art IF
 
-```java
-String kundenTyp = "PREMIUM";
-
-int rabatt = switch (kundenTyp) {
-    case "STANDARD" -> 0;
-    case "PREMIUM" -> 10;
-    case "VIP" -> 20;
-    default -> 0;
-};
-
-System.out.println("Dein Rabatt: " + rabatt + "%");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block4deep/switchexpressions/SwitchExample.java" data-region="folie103"></code></pre>
 
 Note:
-(Original: PPTX-Folie 103)
 
 ---
 
@@ -180,33 +119,9 @@ Note:
 
 - Die andere Art IF
 
-```java
-String kundenTyp = "PREMIUM";
-
-int rabatt = switch (kundenTyp) {
-    case "STANDARD" -> {
-System.out.println("kein Discount");
-yield 0;
-    }
-    case "PREMIUM" -> {
-System.out.println("bissle Discount");
-yield 10;
-    }
-    case "VIP" -> {
-System.out.println("Praktiker Discount");
-yield 20;
-    }
-    default -> {
-System.out.println("kein Discount");
-yield 0;
-    }
-};
-
-System.out.println("Dein Rabatt: " + rabatt + "%");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block4deep/switchexpressions/SwitchExample.java" data-region="folie104"></code></pre>
 
 Note:
-(Original: PPTX-Folie 104)
 
 ---
 
@@ -216,21 +131,9 @@ Note:
 
 - STANDARD vs. default
 
-```java
-String kundenTyp = "PREMIUM";
-
-int rabatt = switch (kundenTyp) {
-    case "STANDARD" -> 0;
-    case "PREMIUM" -> 10;
-    case "VIP" -> 20;
-    default -> 0;
-};
-
-System.out.println("Dein Rabatt: " + rabatt + "%");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block4deep/switchexpressions/SwitchExample.java" data-region="folie103"></code></pre>
 
 Note:
-(Original: PPTX-Folie 105)
 
 ---
 
@@ -240,20 +143,9 @@ Note:
 
 - STANDARD vs. default
 
-```java
-Type kundenTyp = Type.PREMIUM;
-
-int rabatt = switch (kundenTyp) {
-    case STANDARD -> 0;
-    case PREMIUM -> 10;
-    case VIP -> 20;
-};
-
-System.out.println("Dein Rabatt: " + rabatt + "%");
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block4deep/switchexpressions/SwitchExample.java" data-region="folie106"></code></pre>
 
 Note:
-(Original: PPTX-Folie 106)
 
 ---
 
@@ -274,7 +166,6 @@ Note:
 - https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.9
 
 Note:
-(Original: PPTX-Folie 107)
 
 ---
 
@@ -285,23 +176,9 @@ Note:
 - <strong>Übung</strong>
     - Wandle das if-else Konstrukt in eine Switch Expression mit Enums um.
 
-```java
-public String getDisplayMessage(String carStatus) {
-
-    if (carStatus.equals("DRIVING")) {
-        return "Gute Fahrt! Odometer läuft.";
-    } else if (carStatus.equals("STOPPED") || carStatus.equals("PARKED")) {
-        return "Fahrzeug steht sicher.";
-    } else if (carStatus.equals("REFUELING")) {
-        return "Tankvorgang läuft... Bitte Motor auslassen.";
-    } else {
-        return "Unbekannter Systemstatus!";
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/aufgaben/IfToSwitch.java" data-region="folie108"></code></pre>
 
 Note:
-(Original: PPTX-Folie 108)
 
 ---
 
@@ -311,20 +188,9 @@ Note:
 
 - <strong>Zurück zur Hausaufgabe vor 2 Wochen</strong>
 
-```java
-public class Car {
-
-    private String model;
-    private int buildYear;
-    private String color;
-    private boolean leftHandDrive;
-    private boolean secondHand;
-    private double odometer;
-    private List<String> features;
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/folien/folie109/Car.java" data-region="folie"></code></pre>
 
 Note:
-(Original: PPTX-Folie 109)
 
 ---
 
@@ -342,7 +208,6 @@ Note:
         - Sportwagen 149.99 €
 
 Note:
-(Original: PPTX-Folie 110)
 
 ---
 
@@ -356,7 +221,6 @@ Note:
     - Verkettung und Aufspaltung
 
 Note:
-(Original: PPTX-Folie 111)
 
 ---
 
@@ -369,12 +233,9 @@ Note:
     - Transformationen
     - Verkettung und Aufspaltung
 
-```java
-String text = "Hallo meine Freunde";
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/folien/folie112/Beispiele.java" data-region="beispiel1"></code></pre>
 
 Note:
-(Original: PPTX-Folie 112)
 
 ---
 
@@ -434,7 +295,6 @@ text.isEmpty()
 </div>
 
 Note:
-(Original: PPTX-Folie 113)
 
 ---
 
@@ -457,7 +317,6 @@ text.repeat(10)
 ```
 
 Note:
-(Original: PPTX-Folie 114)
 
 ---
 
@@ -475,7 +334,6 @@ Note:
 - <strong>Call-Stack:</strong> Jeder Aufruf „merkt“ sich Kontext -&gt; wird nach Rückkehr fortgesetzt
 
 Note:
-(Original: PPTX-Folie 115)
 
 ---
 
@@ -489,12 +347,7 @@ Note:
 - <strong>Rekursion im Einsatz</strong>
     - Problem wird bei jedem Aufruf „kleiner“ (n-&gt;n-1)
 
-```java
-static int pow(int a, int n) {
-    if (n == 0) return 1;
-    return a * pow(a, n - 1);
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/folien/folie116/Beispiele.java" data-region="member1"></code></pre>
 
 </div>
 <div>
@@ -505,7 +358,6 @@ static int pow(int a, int n) {
 </div>
 
 Note:
-(Original: PPTX-Folie 116)
 
 ---
 
@@ -519,33 +371,17 @@ Note:
 - <strong>Rekursion vs. Iteration</strong>
 - Beide ist korrekt, jedoch ist rekursiv ist oft „mathematisch“ näher dran, iterativ meist ressourcenschonender
 
-```java
-static int recursiveFactorial(int value) {
-    if (value <= 1) {
-        return 1;
-    }
-    return value * recursiveFactorial(value - 1);
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/RecursionVsIteration.java" data-region="folie117"></code></pre>
 
 </div>
 <div>
 
-```java
-static int iterativeFactorial(int value) {
-    int sum = 1;
-    for (int i = 2; i <= value; i++) {
-        sum *= i;
-    }
-    return sum;
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/RecursionVsIteration.java" data-region="folie117b"></code></pre>
 
 </div>
 </div>
 
 Note:
-(Original: PPTX-Folie 117)
 
 ---
 
@@ -565,7 +401,6 @@ Note:
 
 
 Note:
-(Original: PPTX-Folie 118)
 
 ---
 
@@ -584,7 +419,6 @@ Note:
     - Debugging kniffliger
 
 Note:
-(Original: PPTX-Folie 119)
 
 ---
 
@@ -603,7 +437,6 @@ Note:
     - Zustand/Indizes manuell verwalten
 
 Note:
-(Original: PPTX-Folie 120)
 
 ---
 
@@ -616,7 +449,6 @@ Note:
     - Erstelle ein Camelcase nach jedem Buchstaben (z.B. oTtO)
 
 Note:
-(Original: PPTX-Folie 121)
 
 ---
 
@@ -627,7 +459,6 @@ Note:
 <img src="img/f7c9adc76e.png" alt="">
 
 Note:
-(Original: PPTX-Folie 122)
 
 ---
 
@@ -635,22 +466,9 @@ Note:
 
 ## IMMUTABILITY: <span>records</span>
 
-```java
-public final class ClassicCar {
-
-    private final String model;
-    private final Color color;
-    private final double price;
-
-    public ClassicCar(String model, Color color, double price) {
-        this.model = model;
-        this.color = color;
-        this.price = price;
-    }
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block5/folien/folie123/ClassicCar.java" data-region="folie"></code></pre>
 
 Note:
-(Original: PPTX-Folie 123)
 
 ---
 
@@ -661,7 +479,6 @@ Note:
 <img src="img/55c706f86c.png" alt="">
 
 Note:
-(Original: PPTX-Folie 124)
 
 ---
 
@@ -674,4 +491,3 @@ Note:
 <img src="img/9a5d95a1a8.png" alt="">
 
 Note:
-(Original: PPTX-Folie 125)

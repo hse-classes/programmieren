@@ -14,6 +14,7 @@ public class CastingVsInstanceOf {
             System.out.println(s);
         }
 
+        // region folie143
         List<Object> objects = new ArrayList<>();
         objects.add("Hello");
         objects.add(123);
@@ -25,6 +26,7 @@ public class CastingVsInstanceOf {
                 System.out.println(i);
             }
         }
+        // endregion
 
         List<Car> cars = new ArrayList<>();
         cars.add(new FastCar());
@@ -36,6 +38,7 @@ public class CastingVsInstanceOf {
 
     }
 
+    // region folie144
     static class FastCar extends Car {
 
         @Override
@@ -57,4 +60,5 @@ public class CastingVsInstanceOf {
     static class Car {
 
     }
+    // endregion
 }

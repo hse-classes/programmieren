@@ -5,7 +5,6 @@
 ### Polymorphie
 
 Note:
-Automatisch aus Programmieren-1-WKB.pptx (Folien 126–144) konvertiert.
 
 
 ---
@@ -33,7 +32,6 @@ Automatisch aus Programmieren-1-WKB.pptx (Folien 126–144) konvertiert.
 </div>
 
 Note:
-(Original: PPTX-Folie 126)
 
 ---
 
@@ -56,7 +54,6 @@ Note:
         - toString(): returns &lt;Eigenschaften&gt;
 
 Note:
-(Original: PPTX-Folie 127)
 
 ---
 
@@ -79,7 +76,6 @@ Note:
     - Bei tiefer Verschachtelung unübersichtlich und schwer nachvollziehbar
 
 Note:
-(Original: PPTX-Folie 128)
 
 ---
 
@@ -95,7 +91,6 @@ Note:
 - Overloading und Overriding
 
 Note:
-(Original: PPTX-Folie 129)
 
 ---
 
@@ -115,7 +110,6 @@ Note:
     - charge(int kWh)
 
 Note:
-(Original: PPTX-Folie 130)
 
 ---
 
@@ -126,25 +120,7 @@ Note:
 <div class="cols">
 <div>
 
-```java
-public class Vehicle {
-    protected int wheels;
-    protected int horsepower;
-
-    public Vehicle(int wheels, int horsepower) {
-        this.wheels = wheels;
-        this.horsepower = horsepower;
-    }
-
-    public void drive() {
-    }
-
-    @Override
-    public String toString() {
-        return "wheels=" + wheels + ", horsepower=" + horsepower;
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block6/folien/folie131/Vehicle.java" data-region="folie"></code></pre>
 
 </div>
 <div>
@@ -173,7 +149,6 @@ public abstract class Vehicle {
     }
 }
 
-(Original: PPTX-Folie 131)
 
 ---
 
@@ -184,32 +159,7 @@ public abstract class Vehicle {
 <div class="cols">
 <div>
 
-```java
-public class CombustionCar extends Vehicle {
-
-    private int fuelLevel;
-
-    public CombustionCar(int wheels, int horsepower, int fuelLevel) {
-        super(wheels, horsepower);
-        this.fuelLevel = fuelLevel;
-    }
-
-    public int refuel(int fuel) {
-        return this.fuelLevel += fuel;
-    }
-
-    @Override
-    public void drive() {
-        this.fuelLevel -= 50;
-        System.out.println("Vroom vroom");
-    }
-
-    @Override
-    public String toString() {
-        return "CombustionCar{" + super.toString() + ", fuelLevel=" + fuelLevel + "}";
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block6/folien/folie131/CombustionCar.java" data-region="folie"></code></pre>
 
 </div>
 <div>
@@ -245,7 +195,6 @@ public class CombustionCar extends Vehicle {
     }
 }
 
-(Original: PPTX-Folie 132)
 
 ---
 
@@ -256,32 +205,7 @@ public class CombustionCar extends Vehicle {
 <div class="cols">
 <div>
 
-```java
-public class ElectricCar extends Vehicle {
-
-    private int batteryLevel;
-
-    public ElectricCar(int wheels, int horsepower, int batteryLevel) {
-        super(wheels, horsepower);
-        this.batteryLevel = batteryLevel;
-    }
-
-    public void charge(int kWh) {
-        this.batteryLevel += kWh;
-    }
-
-    @Override
-    public void drive() {
-        this.batteryLevel -= 100;
-        System.out.println("Whirr...");
-    }
-
-    @Override
-    public String toString() {
-        return "ElectricCar{" + super.toString() + ", batteryLevel=" + batteryLevel + "}";
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block6/folien/folie131/ElectricCar.java" data-region="folie"></code></pre>
 
 </div>
 <div>
@@ -317,7 +241,6 @@ public class ElectricCar extends Vehicle {
     }
 }
 
-(Original: PPTX-Folie 133)
 
 ---
 
@@ -352,7 +275,6 @@ public class ElectricCar extends Vehicle {
 </div>
 
 Note:
-(Original: PPTX-Folie 134)
 
 ---
 
@@ -375,7 +297,6 @@ Note:
         - toString(): returns &lt;Eigenschaften&gt;
 
 Note:
-(Original: PPTX-Folie 135)
 
 ---
 
@@ -400,19 +321,12 @@ Note:
 </div>
 <div>
 
-```java
-public abstract class Vehicle {
-    protected int wheels;
-    protected int horsepower;
-
-    public abstract void drive();
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block6/folien/folie136/Vehicle.java" data-region="folie"></code></pre>
 
 </div>
 </div>
 
 Note:
-(Original: PPTX-Folie 136)
 
 ---
 
@@ -436,7 +350,6 @@ Note:
     - Kein Zustand, keine Logik
 
 Note:
-(Original: PPTX-Folie 137)
 
 ---
 
@@ -451,7 +364,6 @@ Note:
 - Methoden implementieren Konkretes Verhalten der Interface-Methoden in jeder Klasse ausprogrammieren.
 
 Note:
-(Original: PPTX-Folie 138)
 
 ---
 
@@ -459,24 +371,9 @@ Note:
 
 ## Polymorphie: <span>Structure</span>
 
-```java
-public interface Chargeable {
-
-    void charge(int kWh);
-
-    void startCharging();
-
-    void stopCharging();
-
-    boolean isCharging();
-
-    int getBatteryLevel();
-
-    int getRemainingChargeTime();
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block6/folien/folie139/Chargeable.java" data-region="folie"></code></pre>
 
 Note:
-(Original: PPTX-Folie 139)
 
 ---
 
@@ -516,7 +413,6 @@ vehicles.add(new ElectricScooter());
 </div>
 
 Note:
-(Original: PPTX-Folie 140)
 
 ---
 
@@ -542,7 +438,6 @@ Note:
     - Wenn das Fahrzeug beides hat, dann beides abziehen/hinzufügen möglich
 
 Note:
-(Original: PPTX-Folie 141)
 
 ---
 
@@ -553,7 +448,6 @@ Note:
 <img src="img/613c7a1f4c.png" alt="">
 
 Note:
-(Original: PPTX-Folie 142)
 
 ---
 
@@ -561,22 +455,9 @@ Note:
 
 ## Polymorphie: <span>Casting und instance of</span>
 
-```java
-List<Object> objects = new ArrayList<>();
-objects.add("Hello");
-objects.add(123);
-
-for (final Object o : objects) {
-    if (o instanceof String s) {
-        System.out.println(s);
-    } else if (o instanceof Integer i) {
-        System.out.println(i);
-    }
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block6/CastingVsInstanceOf.java" data-region="folie143"></code></pre>
 
 Note:
-(Original: PPTX-Folie 143)
 
 ---
 
@@ -587,29 +468,7 @@ Note:
 <div class="cols">
 <div>
 
-```java
-static class FastCar extends Car {
-
-    @Override
-    public String toString() {
-        return "FastCar";
-    }
-
-}
-
-static class SlowCar extends Car {
-
-    @Override
-    public String toString() {
-        return "SlowCar";
-    }
-
-}
-
-static class Car {
-
-}
-```
+<pre><code class="language-java" data-src="../../src/hse/programmieren/block6/CastingVsInstanceOf.java" data-region="folie144"></code></pre>
 
 </div>
 <div>
@@ -620,4 +479,3 @@ static class Car {
 </div>
 
 Note:
-(Original: PPTX-Folie 144)
