@@ -34,3 +34,7 @@ bin/
 /.idea/misc.xml
 /.idea/programmieren.iml
 /.idea/workspace.xml
+
+### Folien-PDF-Export ###
+node_modules/
+/pdf/

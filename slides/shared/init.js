@@ -17,3 +17,14 @@ Reveal.initialize({
     else if (lines > 16) pre.style.fontSize = '0.5em';
   });
 });
+
+// PDF-Export (?print-pdf): Logo und Fußzeile auf jede Seite kopieren,
+// sonst stehen sie nur auf der ersten Seite
+Reveal.on('pdf-ready', () => {
+  const extras = document.querySelectorAll('body > .hse-logo, body > .hse-footer');
+  document.querySelectorAll('.reveal .pdf-page').forEach((page) => {
+    extras.forEach((el) => page.appendChild(el.cloneNode(true)));
+  });
+  extras.forEach((el) => el.remove());
+  document.documentElement.classList.add('hse-pdf-ready');
+});

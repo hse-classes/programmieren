@@ -10,6 +10,7 @@ slides/
 │   ├── hse.css           HSE-Theme (Farben, Logo, Fußzeile)
 │   ├── code-include.js   bindet Code aus src/ in die Folien ein
 │   └── init.js           reveal.js-Konfiguration
+├── tools/                PDF-Export (wird von der GitHub Action genutzt)
 └── blockN/
     ├── index.html        Einstieg (muss man normalerweise nicht anfassen)
     ├── slides.md         ← hier stehen die Folien
@@ -28,7 +29,28 @@ kleinen lokalen Webserver, der das **ganze Repo** ausliefert (Doppelklick auf di
 
 Tastenkürzel in der Präsentation: `S` Sprecheransicht mit Notizen, `F` Vollbild,
 `Esc` Folienübersicht, `Strg+Shift+F` Suche, `?` alle Kürzel.
-PDF-Export: URL mit `?print-pdf` öffnen und im Browser drucken.
+PDF-Export von Hand: URL mit `?print-pdf` öffnen und im Browser drucken (Ziel „Als PDF speichern“, Ränder „Keine“).
+
+## PDFs für Moodle (automatisch)
+
+Bei jedem Push auf `main` baut GitHub automatisch aus jedem Block ein PDF. Man muss dafür nichts tun.
+
+1. Auf der Repo-Seite rechts unter **Releases** den obersten Eintrag „Folien …“ öffnen
+   (oder direkt `https://github.com/hse-classes/programmieren/releases/latest`).
+2. Unter **Assets** liegen die PDFs, z. B. `Block-4-Schleifen-Collections-und-Klassen.pdf`.
+   Herunterladen und in Moodle hochladen.
+
+- Es bleiben nur die **letzten 5 Releases**, ältere werden samt PDFs automatisch gelöscht.
+- Ob der Lauf geklappt hat, steht unter dem Reiter **Actions** („Folien als PDF“, grüner Haken).
+  Dort kann man ihn über **Run workflow** auch von Hand starten.
+- Der Lauf bricht ab (roter Haken, kein neues Release), wenn ein `data-src`-Code nicht geladen werden kann.
+  Im Log steht dann, welche Datei fehlt.
+- Folien, die zu lang für eine Seite sind, landen im PDF auf zwei Seiten. Das Log zeigt sie als Hinweis
+  „zu lang“ an. Dann am besten die Folie kürzen oder aufteilen.
+
+Die Einstellungen stehen in `.github/workflows/folien-pdf.yml`, das Export-Skript in `slides/tools/export-pdf.mjs`.
+Lokal ausprobieren (Node.js nötig): `cd slides/tools && npm install && npx playwright install chromium && npm run pdf`,
+die PDFs landen dann im Ordner `pdf/` im Repo-Root.
 
 ## Folien bearbeiten
 

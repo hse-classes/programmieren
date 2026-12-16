@@ -1,0 +1,12 @@
+{
+  "name": "folien-pdf-export",
+  "private": true,
+  "description": "Erzeugt aus den reveal.js-Folien PDFs (wird von der GitHub Action genutzt)",
+  "type": "module",
+  "scripts": {
+    "pdf": "cd ../.. && node slides/tools/export-pdf.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.66.0"
+  }
+}

@@ -1,0 +1,64 @@
+# Baut bei jedem Push auf main aus allen Blöcken (slides/blockN) ein PDF
+# und veröffentlicht sie als GitHub Release ("Releases" rechts auf der Repo-Seite).
+# Es bleiben nur die letzten 5 Releases, ältere werden samt Tag und PDFs gelöscht.
+name: Folien als PDF
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # erlaubt auch einen manuellen Start unter "Actions" > "Folien als PDF" > "Run workflow"
+
+permissions:
+  contents: write # nötig, um Releases anzulegen und zu löschen
+
+concurrency:
+  group: folien-pdf
+  cancel-in-progress: false
+
+env:
+  KEEP_RELEASES: 5
+  TAG_PREFIX: folien-
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo auschecken
+        uses: actions/checkout@v6
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Playwright mit Chromium installieren
+        working-directory: slides/tools
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: PDFs erzeugen
+        run: node slides/tools/export-pdf.mjs pdf
+
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${TAG_PREFIX}$(date -u +%Y-%m-%d)-${GITHUB_RUN_NUMBER}"
+          NOTES="Folien-PDFs für Moodle, automatisch gebaut aus Commit ${GITHUB_SHA::7}: $(git log -1 --pretty=%s)"
+          gh release create "$TAG" pdf/*.pdf \
+            --title "Folien $(TZ=Europe/Berlin date +'%d.%m.%Y %H:%M') (#${GITHUB_RUN_NUMBER})" \
+            --notes "$NOTES" \
+            --target "$GITHUB_SHA" \
+            --latest
+
+      - name: Alte Releases löschen (nur die letzten ${{ env.KEEP_RELEASES }} bleiben)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName,createdAt \
+            --jq "[.[] | select(.tagName | startswith(\"${TAG_PREFIX}\"))] | sort_by(.createdAt) | reverse | .[${KEEP_RELEASES}:] | .[].tagName" |
+          while read -r tag; do
+            echo "Lösche $tag"
+            gh release delete "$tag" --cleanup-tag --yes
+          done
