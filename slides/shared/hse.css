@@ -64,4 +64,5 @@
 .hse-logo { position: fixed; top: 14px; right: 22px; height: 48px; z-index: 30; }
 .hse-footer { position: fixed; bottom: 10px; left: 22px; font-size: 13px; color: #888; z-index: 30; font-family: Calibri, Carlito, Arial, sans-serif; }
 .reveal .slide-number { background: transparent; color: #888; font-size: 13px; }
-@media print { .hse-logo, .hse-footer { position: absolute; } }
+/* PDF-Export: init.js kopiert Logo und Fußzeile in jede Seite */
+html.reveal-print .pdf-page .hse-logo, html.reveal-print .pdf-page .hse-footer { position: absolute; }
