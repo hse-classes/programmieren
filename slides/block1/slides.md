@@ -2,7 +2,7 @@
 <!-- .slide: class="title-slide" -->
 # Programmieren 1 WKB
 
-### Vorlesung 1–15
+### Vorlesung
 
 Hochschule Esslingen
 
@@ -105,7 +105,7 @@ Note:
 - Note rein aus der Vorlesung, das Labor ist nur zu bestehen
 - Das Labor ist eine Pflichtveranstaltung und es herrscht Anwensenheitspflicht
 - Klausur handschriftlich **90min**
-- Probeklausur voraussichtlich im Dezember
+- Probeklausur am Freitag, 04. Juni
 
 Note:
 
