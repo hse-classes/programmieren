@@ -9,6 +9,7 @@
 |---|---|
 | Fr, 04.06.2027 | Probeklausur |
 | Fr, 11.06.2027 | Feedback und Wiederholung |
+| Fr, 25.06.2027 | Letzte Vorlesung |
 | 05.07. – 23.07.2027 | Prüfungszeit |
 
 Alle Semestertermine: [Hochschulkalender 2027](https://www.hs-esslingen.de/fileadmin/media/Aktuelles/Semestertermine/Kalender_2027_V01.pdf)
