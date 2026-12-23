@@ -1,6 +1,7 @@
-// Exportiert jeden Block (slides/blockN) als PDF nach pdf/.
+// Exportiert von jedem Block (slides/blockN) die Folien und das Cheat-Sheet als PDF nach pdf/.
 // Aufruf im Repo-Root:  node slides/tools/export-pdf.mjs [ausgabeordner]
 // Braucht Playwright (npm install playwright && npx playwright install chromium).
+import { existsSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { readFile, readdir, mkdir, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve } from 'node:path';
@@ -40,6 +41,21 @@ await mkdir(outDir, { recursive: true });
 const browser = await chromium.launch();
 let failed = false;
 
+// Code-Beispiele, die code-include.js nicht laden konnte, brechen den Lauf am Ende ab
+const checkCode = async (page, name) => {
+  const missing = await page.$$eval('code[data-src]', (els) =>
+    els.filter((e) => e.textContent.startsWith('// Code konnte nicht geladen werden')).map((e) => e.dataset.src));
+  if (missing.length) { failed = true; console.error(`${name}: Code fehlt: ${missing.join(', ')}`); }
+};
+
+// Dateiname aus dem <title>, z. B. "Block-2-Einfuehrung-in-Java.pdf" (ohne Umlaute/Sonderzeichen für Moodle)
+const pdfFile = async (page) => {
+  const title = (await page.title()).split(' – ')[0]
+    .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/Ä/g, 'Ae').replace(/Ö/g, 'Oe')
+    .replace(/Ü/g, 'Ue').replace(/ß/g, 'ss').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return join(outDir, `${title}.pdf`);
+};
+
 for (const block of blocks) {
   const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
   const errors = [];
@@ -58,15 +74,8 @@ for (const block of blocks) {
   });
   await page.waitForTimeout(500);
 
-  const missing = await page.$$eval('code[data-src]', (els) =>
-    els.filter((e) => e.textContent.startsWith('// Code konnte nicht geladen werden')).map((e) => e.dataset.src));
-  if (missing.length) { failed = true; console.error(`${block}: Code fehlt: ${missing.join(', ')}`); }
-
-  // Dateiname aus dem <title>, z. B. "Block-2-Einfuehrung-in-Java.pdf" (ohne Umlaute/Sonderzeichen für Moodle)
-  const title = (await page.title()).split(' – ')[0]
-    .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/Ä/g, 'Ae').replace(/Ö/g, 'Oe')
-    .replace(/Ü/g, 'Ue').replace(/ß/g, 'ss').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const file = join(outDir, `${title}.pdf`);
+  await checkCode(page, block);
+  const file = await pdfFile(page);
   await page.pdf({ path: file, preferCSSPageSize: true, printBackground: true });
 
   // Folien, die nicht auf eine Seite passen, landen auf mehreren PDF-Seiten: Hinweis ausgeben
@@ -79,6 +88,28 @@ for (const block of blocks) {
   console.log(`${block}: ${slides} Folien -> ${file}`);
   if (tooLong.length) console.warn(`${block}: zu lang, im PDF auf mehrere Seiten verteilt: ${tooLong.join('; ')}`);
   if (errors.length) console.warn(`${block}: Browser-Fehler:\n  ${errors.join('\n  ')}`);
+  await page.close();
+}
+
+// Cheat-Sheets: je Block eine A4-Seite aus cheatsheet.html
+for (const block of blocks) {
+  if (!existsSync(join(root, 'slides', block, 'cheatsheet.html'))) continue;
+  const name = `${block}/cheatsheet`;
+  const page = await browser.newPage();
+  page.on('pageerror', (e) => console.error(`${name}: Browser-Fehler: ${e.message}`));
+  await page.emulateMedia({ media: 'print' });
+  await page.goto(`${base}/slides/${name}.html`, { waitUntil: 'networkidle' });
+  await page.waitForSelector('html.cheatsheet-ready', { state: 'attached', timeout: 60000 });
+  await page.evaluate(() => document.fonts.ready);
+  await checkCode(page, name);
+
+  // Was nicht in die drei Spalten passt, wäre im PDF abgeschnitten
+  const tooLong = await page.$eval('main', (m) => m.scrollWidth > m.clientWidth + 1 || m.scrollHeight > m.clientHeight + 1);
+  if (tooLong) { failed = true; console.error(`${name}: zu lang für eine A4-Seite, bitte cheatsheet.md kürzen`); }
+
+  const file = await pdfFile(page);
+  await page.pdf({ path: file, preferCSSPageSize: true, printBackground: true });
+  console.log(`${name}: -> ${file}`);
   await page.close();
 }
 

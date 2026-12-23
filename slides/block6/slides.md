@@ -479,3 +479,37 @@ Note:
 </div>
 
 Note:
+
+---
+
+## Quellen: <span>Offizielle Java-Dokumentation</span>
+
+<p class="subtitle">Zum Nachschlagen (Java 25)</p>
+
+<div class="cols">
+<div>
+
+<strong>API-Doku zu diesem Block</strong>
+
+- [Object](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html): Oberklasse von allem: toString(), equals()
+- [Override](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Override.html): die Annotation @Override
+- [List](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html): Interface für Listen
+- [Set](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html): Interface für Mengen
+- [Map](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html): Interface für Schlüssel und Wert
+- [ClassCastException](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ClassCastException.html): falscher Cast
+
+</div>
+<div>
+
+<strong>Sprache und Einstieg</strong>
+
+- [Klassen, extends und abstract](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html) (JLS, Kapitel 8)
+- [Interfaces](https://docs.oracle.com/javase/specs/jls/se25/html/jls-9.html) (JLS, Kapitel 9)
+- [instanceof und Casts](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html) (JLS, Kapitel 15)
+- [Startseite der Java-25-API](https://docs.oracle.com/en/java/javase/25/docs/api/index.html)
+- [Alle Klassen und Interfaces](https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html)
+
+</div>
+</div>
+
+Note:

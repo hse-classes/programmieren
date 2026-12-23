@@ -491,3 +491,36 @@ Note:
 <img src="img/9a5d95a1a8.png" alt="">
 
 Note:
+
+---
+
+## Quellen: <span>Offizielle Java-Dokumentation</span>
+
+<p class="subtitle">Zum Nachschlagen (Java 25)</p>
+
+<div class="cols">
+<div>
+
+<strong>API-Doku zu diesem Block</strong>
+
+- [String](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html): alle Textmethoden
+- [StringBuilder](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/StringBuilder.html): Texte schrittweise aufbauen
+- [Enum](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Enum.html): values(), name(), ordinal()
+- [Record](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Record.html): Basis aller Records
+- [StackOverflowError](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/StackOverflowError.html): zu tiefe Rekursion
+
+</div>
+<div>
+
+<strong>Sprache und Einstieg</strong>
+
+- [Enums und Records](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html) (JLS, Kapitel 8)
+- [switch und yield](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html) (JLS, Kapitel 14)
+- [switch als Ausdruck](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html) (JLS, Kapitel 15)
+- [Startseite der Java-25-API](https://docs.oracle.com/en/java/javase/25/docs/api/index.html)
+- [Alle Klassen und Interfaces](https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html)
+
+</div>
+</div>
+
+Note:

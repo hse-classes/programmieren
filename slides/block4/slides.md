@@ -1092,3 +1092,39 @@ Note:
 <pre><code class="language-java" data-src="../../src/hse/programmieren/block4/Car.java" data-region="folie088"></code></pre>
 
 Note:
+
+---
+
+## Quellen: <span>Offizielle Java-Dokumentation</span>
+
+<p class="subtitle">Zum Nachschlagen (Java 25)</p>
+
+<div class="cols">
+<div>
+
+<strong>API-Doku zu diesem Block</strong>
+
+- [ArrayList](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayList.html): Liste mit Index
+- [HashSet](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashSet.html): Menge ohne Duplikate
+- [HashMap](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashMap.html): Schlüssel und Wert
+- [ArrayBlockingQueue](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/ArrayBlockingQueue.html): Warteschlange
+- [Iterator](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Iterator.html): Collections durchlaufen
+- [Arrays](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Arrays.html): Hilfsmethoden für Arrays
+- [Integer](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html): Wrapper für int
+
+</div>
+<div>
+
+<strong>Sprache und Einstieg</strong>
+
+- [Schleifen, break und continue](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html) (JLS, Kapitel 14)
+- [Arrays](https://docs.oracle.com/javase/specs/jls/se25/html/jls-10.html) (JLS, Kapitel 10)
+- [Klassen, Konstruktoren, Sichtbarkeit](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html) (JLS, Kapitel 8)
+- [Typumwandlungen](https://docs.oracle.com/javase/specs/jls/se25/html/jls-5.html) (JLS, Kapitel 5)
+- [Startseite der Java-25-API](https://docs.oracle.com/en/java/javase/25/docs/api/index.html)
+- [Alle Klassen und Interfaces](https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html)
+
+</div>
+</div>
+
+Note:

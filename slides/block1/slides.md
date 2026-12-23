@@ -175,3 +175,33 @@ Note:
 
 Note:
 
+---
+
+## Quellen: <span>Offizielle Java-Dokumentation</span>
+
+<p class="subtitle">Zum Nachschlagen (Java 25)</p>
+
+<div class="cols">
+<div>
+
+<strong>API-Doku</strong>
+
+- [Startseite der Java-25-API](https://docs.oracle.com/en/java/javase/25/docs/api/index.html): alle Module und Pakete
+- [Alle Klassen und Interfaces](https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html): alphabetische Liste
+- [java.lang](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/package-summary.html): Grundlagen wie String und Math
+- [java.util](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/package-summary.html): Listen, Maps, Scanner
+- [java.io](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/package-summary.html): Dateien lesen und schreiben
+
+</div>
+<div>
+
+<strong>Weitere Einstiege</strong>
+
+- [JDK-25-Dokumentation](https://docs.oracle.com/en/java/javase/25/): Einstieg in alle Themen
+- [Hilfe zur API-Doku](https://docs.oracle.com/en/java/javase/25/docs/api/help-doc.html): So liest man die Seiten
+- [Java Language Specification](https://docs.oracle.com/javase/specs/jls/se25/html/index.html): die Sprache im Detail (JLS)
+
+</div>
+</div>
+
+Note:

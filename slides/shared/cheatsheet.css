@@ -1,0 +1,57 @@
+/* Layout der Cheat-Sheets: eine A4-Seite quer, drei Spalten, druckerfreundlich heller Code */
+@page { size: A4 landscape; margin: 0; }
+:root {
+  --hse-navy: #002d58;
+  --hse-red: #d70f3c;
+  --hse-blue: #00aadc;
+  /* cheatsheet.js wählt die größte Schrift, die noch auf die Seite passt */
+  --text: 1;
+  --code: 1;
+}
+* { box-sizing: border-box; }
+html { background: #e6e9ed; }
+body {
+  width: 297mm; height: 210mm; margin: 0 auto; padding: 7mm 8mm 5mm;
+  display: flex; flex-direction: column; overflow: hidden;
+  background: #fff; color: var(--hse-navy);
+  font: calc(8.2pt * var(--text))/1.28 Calibri, Carlito, Arial, sans-serif;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+header { display: flex; align-items: center; justify-content: space-between; border-bottom: 1.5pt solid var(--hse-red); padding-bottom: 1.5mm; margin-bottom: 2.5mm; }
+header h1 { margin: 0; font-size: 15pt; line-height: 1.1; text-transform: uppercase; color: var(--hse-red); }
+header h1 span { color: var(--hse-navy); }
+header img { height: 9mm; }
+footer { display: flex; justify-content: space-between; margin-top: 1.5mm; font-size: 7pt; color: #666; }
+
+/* Spalten: passt der Inhalt nicht, entsteht rechts eine vierte Spalte (export-pdf.mjs meldet das) */
+main { flex: 1; min-height: 0; columns: 3; column-gap: 4mm; }
+section { break-inside: avoid; margin-bottom: 2.2mm; }
+h2 { margin: 0 0 1mm; padding: .5mm 1.6mm; font-size: calc(9pt * var(--text)); line-height: 1.25; color: #fff; background: var(--hse-navy); border-radius: 1mm; }
+p { margin: 0 0 1mm; }
+ul, ol { margin: 0 0 1mm; padding-left: 3.6mm; }
+li { margin: .2mm 0; }
+li::marker { color: var(--hse-blue); }
+a { color: #00739a; }
+
+/* Merkkasten: in cheatsheet.md mit > am Zeilenanfang */
+blockquote { margin: 0 0 1mm; padding: .8mm 1.6mm; border-left: 1mm solid var(--hse-red); background: #fdeef1; }
+blockquote > :last-child { margin-bottom: 0; }
+
+table { width: 100%; margin: 0 0 1mm; border-collapse: collapse; font-size: calc(7.6pt * var(--text)); line-height: 1.2; }
+th { padding: .4mm 1mm; text-align: left; background: var(--hse-blue); color: #fff; }
+td { padding: .35mm 1mm; vertical-align: top; border-bottom: .3pt solid #b9cfe0; }
+tr:nth-child(even) td { background: #f1f7fc; }
+
+/* Code */
+code { font-family: "Liberation Mono", Consolas, Menlo, "Courier New", monospace; font-size: .9em; }
+:not(pre) > code { background: #eef1f5; border-radius: .5mm; padding: 0 .5mm; }
+th code { background: none !important; padding: 0 !important; }
+pre { margin: 0 0 1mm; padding: 1mm 1.5mm; background: #f5f7fa; border: .3pt solid #cdd6e0; border-radius: 1mm; font-size: calc(7.2pt * var(--code)); line-height: 1.22; }
+pre code { font-size: 1em; white-space: pre-wrap; }
+.hljs-keyword, .hljs-type, .hljs-literal { color: #a3123a; font-weight: bold; }
+.hljs-string { color: #1d6b2c; }
+.hljs-number { color: #0b5cad; }
+.hljs-comment { color: #5f6b7a; font-style: italic; }
+.hljs-title, .hljs-meta { color: #00607f; }
+
+@media screen { body { margin: 8mm auto; box-shadow: 0 2px 14px rgba(0,0,0,.25); } }

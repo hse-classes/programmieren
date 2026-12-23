@@ -9,11 +9,14 @@ slides/
 │   ├── reveal/           reveal.js 6.0.2 (lokal, funktioniert offline)
 │   ├── hse.css           HSE-Theme (Farben, Logo, Fußzeile)
 │   ├── code-include.js   bindet Code aus src/ in die Folien ein
-│   └── init.js           reveal.js-Konfiguration
+│   ├── init.js           reveal.js-Konfiguration
+│   └── cheatsheet.css/.js  Layout der Cheat-Sheets
 ├── tools/                PDF-Export (wird von der GitHub Action genutzt)
 └── blockN/
     ├── index.html        Einstieg (muss man normalerweise nicht anfassen)
     ├── slides.md         ← hier stehen die Folien
+    ├── cheatsheet.html   Einstieg Cheat-Sheet (muss man normalerweise nicht anfassen)
+    ├── cheatsheet.md     ← hier steht das Cheat-Sheet
     └── img/              Bilder des Blocks
 ```
 
@@ -33,18 +36,19 @@ PDF-Export von Hand: URL mit `?print-pdf` öffnen und im Browser drucken (Ziel �
 
 ## PDFs für Moodle (automatisch)
 
-Bei jedem Push auf `main` baut GitHub automatisch aus jedem Block ein PDF. Man muss dafür nichts tun.
+Bei jedem Push auf `main` baut GitHub automatisch aus jedem Block ein PDF mit den Folien und eines mit dem Cheat-Sheet. Man muss dafür nichts tun.
 
 1. Auf der Repo-Seite rechts unter **Releases** den obersten Eintrag „Folien …“ öffnen
    (oder direkt `https://github.com/hse-classes/programmieren/releases/latest`).
-2. Unter **Assets** liegen die PDFs, z. B. `Block-4-Schleifen-Collections-und-Klassen.pdf`.
+2. Unter **Assets** liegen die PDFs, z. B. `Block-4-Schleifen-Collections-und-Klassen.pdf`
+   und `Block-4-Cheat-Sheet-Schleifen-Collections-und-Klassen.pdf`.
    Herunterladen und in Moodle hochladen.
 
 - Es bleiben nur die **letzten 5 Releases**, ältere werden samt PDFs automatisch gelöscht.
 - Ob der Lauf geklappt hat, steht unter dem Reiter **Actions** („Folien als PDF“, grüner Haken).
   Dort kann man ihn über **Run workflow** auch von Hand starten.
-- Der Lauf bricht ab (roter Haken, kein neues Release), wenn ein `data-src`-Code nicht geladen werden kann.
-  Im Log steht dann, welche Datei fehlt.
+- Der Lauf bricht ab (roter Haken, kein neues Release), wenn ein `data-src`-Code nicht geladen werden kann
+  oder ein Cheat-Sheet nicht auf eine Seite passt. Im Log steht dann, woran es liegt.
 - Folien, die zu lang für eine Seite sind, landen im PDF auf zwei Seiten. Das Log zeigt sie als Hinweis
   „zu lang“ an. Dann am besten die Folie kürzen oder aufteilen.
 
@@ -115,6 +119,18 @@ Zwei Spalten:
 </div>
 </div>
 ````
+
+## Cheat-Sheets bearbeiten
+
+Jeder Block hat ein Cheat-Sheet auf **einer A4-Seite** (`blockN/cheatsheet.html`, verlinkt in der Übersicht).
+Der Inhalt steht in `cheatsheet.md`:
+
+- `## Titel` beginnt einen neuen Kasten. Die Kästen verteilen sich von selbst auf drei Spalten.
+- `> Text` ergibt einen rot markierten Merkkasten.
+- Code wird wie in den Folien per `data-src` und `data-region` eingebunden. Die Klassen liegen in
+  `src/hse/programmieren/blockN/cheatsheet/`. Zeilen bis etwa 56 Zeichen passen ohne Umbruch.
+- Die Schriftgröße passt sich an den Inhalt an. Wird es trotzdem zu viel, bricht der PDF-Lauf mit
+  „zu lang für eine A4-Seite“ ab, dann `cheatsheet.md` kürzen.
 
 ## Herkunft
 

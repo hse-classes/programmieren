@@ -397,3 +397,34 @@ Note:
 <pre><code class="language-java" data-src="../../src/hse/programmieren/block2/folien/folie026/Beispiele.java" data-region="beispiel2"></code></pre>
 
 Note:
+
+---
+
+## Quellen: <span>Offizielle Java-Dokumentation</span>
+
+<p class="subtitle">Zum Nachschlagen (Java 25)</p>
+
+<div class="cols">
+<div>
+
+<strong>API-Doku zu diesem Block</strong>
+
+- [String](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html): Texte
+- [System](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/System.html): Konsole mit System.out und System.in
+- [PrintStream](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html): print() und println()
+- [Scanner](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Scanner.html): Eingaben lesen
+
+</div>
+<div>
+
+<strong>Sprache und Einstieg</strong>
+
+- [Datentypen und Variablen](https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html) (JLS, Kapitel 4)
+- [Klassen und Methoden](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html) (JLS, Kapitel 8)
+- [Startseite der Java-25-API](https://docs.oracle.com/en/java/javase/25/docs/api/index.html)
+- [Alle Klassen und Interfaces](https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html)
+
+</div>
+</div>
+
+Note:
