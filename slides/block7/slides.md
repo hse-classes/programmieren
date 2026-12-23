@@ -96,3 +96,36 @@ Note:
 - <strong>Hausis</strong>
 
 Note:
+
+---
+
+## Quellen: <span>Offizielle Java-Dokumentation</span>
+
+<p class="subtitle">Zum Nachschlagen (Java 25)</p>
+
+<div class="cols">
+<div>
+
+<strong>API-Doku zu diesem Block</strong>
+
+- [Exception](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Exception.html): Oberklasse der Exceptions
+- [RuntimeException](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/RuntimeException.html): Exceptions ohne catch-Pflicht
+- [Throwable](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Throwable.html): getMessage(), printStackTrace()
+- [InputMismatchException](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/InputMismatchException.html): falsche Scanner-Eingabe
+- [NullPointerException](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/NullPointerException.html): Zugriff auf null
+- [IllegalArgumentException](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalArgumentException.html): ungültiger Parameter
+
+</div>
+<div>
+
+<strong>Sprache und Einstieg</strong>
+
+- [Exceptions](https://docs.oracle.com/javase/specs/jls/se25/html/jls-11.html) (JLS, Kapitel 11)
+- [try, catch, finally und throw](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html) (JLS, Kapitel 14)
+- [Startseite der Java-25-API](https://docs.oracle.com/en/java/javase/25/docs/api/index.html)
+- [Alle Klassen und Interfaces](https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html)
+
+</div>
+</div>
+
+Note:

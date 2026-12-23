@@ -317,3 +317,33 @@ Note:
 - Schreibe ein oder mehrere If-Bedingungen, die prüfen ob jemand angeschnallt(ja/nein) ist UND der Motor(ja/nein) an ist
 
 Note:
+
+---
+
+## Quellen: <span>Offizielle Java-Dokumentation</span>
+
+<p class="subtitle">Zum Nachschlagen (Java 25)</p>
+
+<div class="cols">
+<div>
+
+<strong>API-Doku zu diesem Block</strong>
+
+- [Math](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Math.html): Runden, Potenzen, Wurzel, Minimum, Maximum
+- [Boolean](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Boolean.html): Wahrheitswerte
+- [String](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html): Texte vergleichen mit equals()
+
+</div>
+<div>
+
+<strong>Sprache und Einstieg</strong>
+
+- [Ausdrücke und Operatoren](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html) (JLS, Kapitel 15)
+- [Anweisungen wie if und else](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html) (JLS, Kapitel 14)
+- [Startseite der Java-25-API](https://docs.oracle.com/en/java/javase/25/docs/api/index.html)
+- [Alle Klassen und Interfaces](https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html)
+
+</div>
+</div>
+
+Note:

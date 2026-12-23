@@ -1,5 +1,5 @@
-# Baut bei jedem Push auf main aus allen Blöcken (slides/blockN) ein PDF
-# und veröffentlicht sie als GitHub Release ("Releases" rechts auf der Repo-Seite).
+# Baut bei jedem Push auf main aus allen Blöcken (slides/blockN) je ein PDF mit den Folien
+# und dem Cheat-Sheet und veröffentlicht sie als GitHub Release ("Releases" rechts auf der Repo-Seite).
 # Es bleiben nur die letzten 5 Releases, ältere werden samt Tag und PDFs gelöscht.
 name: Folien als PDF
 

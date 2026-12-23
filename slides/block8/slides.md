@@ -119,3 +119,38 @@ Note:
       - Gib die sortierte Menge auf der Konsole aus
 
 Note:
+
+---
+
+## Quellen: <span>Offizielle Java-Dokumentation</span>
+
+<p class="subtitle">Zum Nachschlagen (Java 25)</p>
+
+<div class="cols">
+<div>
+
+<strong>API-Doku zu diesem Block</strong>
+
+- [List](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html): contains(), indexOf(), sort()
+- [Collections](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Collections.html): sort(), reverse()
+- [Comparable](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Comparable.html): natürliche Reihenfolge
+- [Comparator](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Comparator.html): eigene Reihenfolge
+- [Objects](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Objects.html): equals() und hash()
+- [File](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/File.html): Pfad zu einer Datei
+- [FileWriter](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/FileWriter.html): Text in Dateien schreiben
+- [Scanner](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Scanner.html): Dateien zeilenweise lesen
+
+</div>
+<div>
+
+<strong>Sprache und Einstieg</strong>
+
+- [Paket java.util](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/package-summary.html)
+- [Paket java.io](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/package-summary.html)
+- [Startseite der Java-25-API](https://docs.oracle.com/en/java/javase/25/docs/api/index.html)
+- [Alle Klassen und Interfaces](https://docs.oracle.com/en/java/javase/25/docs/api/allclasses-index.html)
+
+</div>
+</div>
+
+Note:
