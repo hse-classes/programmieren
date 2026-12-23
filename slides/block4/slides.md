@@ -745,7 +745,7 @@ Note:
     - Primitive Datentypen speichern ihren Wert direkt auf dem Stack
     - Referenzdatentypen halten nur die Adresse, der Wert liegt im Heap
     - Primitive Datentypen haben einen Default als Feld, lokale Variablen haben keinen (Compile Error beim Bauen der Klasse)
-    - Referenzdatentypen, egal wo sie sind, haben immer einen Default von null. (NullPointerException beim Zugriff auf die Instanz)
+    - Referenzdatentypen haben als Feld den Default null (NullPointerException beim Zugriff auf die Instanz), lokale Variablen haben auch hier keinen (Compile Error)
     - Primitive Datentypen: == verlgiecht Werte
     - Referenzdatentypen: == vergleicht Adressen, equals() vergleicht Inhalt
 
