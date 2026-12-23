@@ -99,7 +99,7 @@ Note:
 
 ## Einführung
 
-- 15 Vorlesungstage mit je 4 Vorlesungen à 45 min
+- Vorlesung freitags mit je 4 Vorlesungen à 45 min, Anzahl der Termine je nach Semester und Feiertagen
 - Umfang der Vorlesung aus [Modulhandbuch SPO6 WKB](https://www.hs-esslingen.de/fileadmin/user_upload/hs-esslingen/Institut_fuer_Informatik/Modulhandbuch/Modulhandbuch_SPO6_WKB.pdf)
 - 10ECTS ≈ 300h Arbeit 1/3 der Gesamtzeit des 1. Semesters
 - Note rein aus der Vorlesung, das Labor ist nur zu bestehen
