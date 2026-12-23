@@ -1,5 +1,5 @@
 ## Eckdaten
-- **15 Vorlesungstage** mit je 4 × 45 min
+- **Vorlesung freitags**, je 4 × 45 min, Anzahl der Termine je nach Semester und Feiertagen
 - **10 ECTS ≈ 300 h**, also rund **20 h pro Woche** inklusive Vorlesung und Labor
 - **Labor:** Pflicht mit Anwesenheit, muss bestanden werden, zählt nicht für die Note
 - **Note:** allein die Klausur, **90 min, handschriftlich**
@@ -9,6 +9,7 @@
 |---|---|
 | Fr, 04.06.2027 | Probeklausur |
 | Fr, 11.06.2027 | Feedback und Wiederholung |
+| Fr, 25.06.2027 | Letzte Vorlesung |
 | 05.07. – 23.07.2027 | Prüfungszeit |
 
 Alle Semestertermine: [Hochschulkalender 2027](https://www.hs-esslingen.de/fileadmin/media/Aktuelles/Semestertermine/Kalender_2027_V01.pdf)

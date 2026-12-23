@@ -16,7 +16,7 @@ public class Beispiele {
         int y = 2;
         System.out.println(x / y); // 1 (Ganzzahl)
         System.out.println(y / x); // 0 (Ganzzahl)
-        System.out.println(y / (double) x); // 1.5 (Fließkommazahl)
+        System.out.println(y / (double) x); // 0.666...
         // endregion
     }
 

@@ -250,11 +250,11 @@ Note:
 | char | 0 / 65535 UFT-16 | 'c' | 0 | 16 bit | ja |
 | byte | -128 / 127 | 32 | 0 | 8 bit | ja |
 | short | -32768 / 32767 | 32000 | 0 | 16 bit | ja |
-| int | -2147483648 / 21474483647 | 49190123456 | 0 | 32 bit | ja |
+| int | -2147483648 / 2147483647 | 49190123 | 0 | 32 bit | ja |
 | long | -9223372036854775808 / 9223372036854775807 | 1L | 0L | 64 bit | ja |
 | float | 1.4e-045 - 3.4e+038 | 3.14159265358979323F | 0F | 32 bit | ja |
 | double | 4.9e-324 - 1.7e+308 | 3D | 0D | 64 bit | ja |
-| String | null, leer bis 21474483645 Zeichen | "Das Auto" | null | 319 Gbit | nein |
+| String | null, leer bis 2147483645 Zeichen | "Das Auto" | null | 319 Gbit | nein |
 
 
 Note:
